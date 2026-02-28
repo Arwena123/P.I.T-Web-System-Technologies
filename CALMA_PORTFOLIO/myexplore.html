@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Match · Explorer</title>
+  <link rel="stylesheet" href="/explore.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <header>
+    <div class="header-inner">
+      <button class="back-btn"><a href="/portfolio.html">Back to Portfolio</a></button>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">MOVES</span>
+          <span class="stat-value" id="moves">00</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-label">PAIRS</span>
+          <span class="stat-value" id="pairs">0/8</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-label">TIME</span>
+          <span class="stat-value" id="timer">00:00</span>
+        </div>
+      </div>
+      <button class="btn-reset" id="resetBtn">↺ RESET</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="board-container">
+      <div class="board" id="board"></div>
+    </div>
+  </main>
+
+  <!-- Win Modal -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <div class="modal-glyph">◈</div>
+      <h2>Expedition<br>Complete</h2>
+      <div class="modal-stats">
+        <div class="m-stat">
+          <span class="m-label">MOVES</span>
+          <span class="m-val" id="finalMoves">—</span>
+        </div>
+        <div class="m-stat">
+          <span class="m-label">TIME</span>
+          <span class="m-val" id="finalTime">—</span>
+        </div>
+        <div class="m-stat">
+          <span class="m-label">RATING</span>
+          <span class="m-val" id="finalRating">—</span>
+        </div>
+      </div>
+      <button class="btn-play-again" id="playAgainBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="/explore.js"></script>
+</body>
+</html>
